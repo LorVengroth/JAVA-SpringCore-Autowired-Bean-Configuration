@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>learning.dependency.injection</groupId>
-	<artifactId>DI</artifactId>
+	<artifactId>Autowired-Component-Bean</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>DI</name>
 	<description>learning dependency injection</description>
